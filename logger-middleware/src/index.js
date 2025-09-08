@@ -8,12 +8,12 @@ async function getAuthToken() {
   if (tokenCache && tokenExpiry > now + 5000) return tokenCache;
 
   const body = {
-    email: process.env.AFFORD_EMAIL || "",
-    name: process.env.AFFORD_NAME || "",
-    rollNo: process.env.AFFORD_ROLLNO || "",
-    accessCode: process.env.AFFORD_ACCESS_CODE || "",
-    clientID: process.env.AFFORD_CLIENT_ID || "",
-    clientSecret: process.env.AFFORD_CLIENT_SECRET || "",
+    email: "abhishek.singh.dev147@gmail.com",
+    name: "abhishek gautam",
+    rollNo: "2201641640005",
+    accessCode: "sAWTuR",
+    clientID: "c01379a2-e963-4e03-b9d5-cfbda587f179",
+    clientSecret: "vDDyBbQaxeEqPQqJ"
   };
 
   const res = await fetch(`${BASE_URL}/auth`, {
@@ -50,4 +50,3 @@ export async function Log(stack, level, pkg, message) {
   } catch (e) {
   }
 }
-
